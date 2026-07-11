@@ -57,7 +57,7 @@ A production-quality REST API demonstrating advanced Continuous Integration prac
 
 ---
 
-## Technology Stack
+## Tech Stack
 
 | Technology         | Version    | Purpose                |
 | ------------------ | ---------- | ---------------------- |
